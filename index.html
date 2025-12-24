@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NyumbaniHub | Find Your Dream Home in Kenya</title>
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Swahili touch: Add Kenyan flag color theme -->
+    <style>
+        :root {
+            --kenya-green: #006600;
+            --kenya-red: #BB0000;
+            --kenya-black: #000000;
+            --kenya-white: #FFFFFF;
+            --accent-gold: #D4AF37;
+            --neutral-gray: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header with Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo with Kenyan touch -->
+                <div class="logo">
+                    <h1>Nyumbani<span class="logo-highlight">Hub</span></h1>
+                    <p class="logo-tagline">Kenya's Trusted Real Estate Partner</p>
+                </div>
+                
+                <!-- Navigation -->
+                <nav class="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link active">Home</a></li>
+                        <li><a href="#buy" class="nav-link">Buy</a></li>
+                        <li><a href="#rent" class="nav-link">Rent</a></li>
+                        <li><a href="#neighborhoods" class="nav-link">Neighborhoods</a></li>
+                        <li><a href="#agents" class="nav-link">Agents</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- CTA Buttons -->
+                <div class="header-actions">
+                    <button class="btn btn-outline"><i class="fas fa-user"></i> Sign In</button>
+                    <button class="btn btn-primary"><i class="fas fa-plus"></i> List Property</button>
+                </div>
+                
+                <!-- Mobile Menu Toggle -->
+                <button class="mobile-menu-toggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Property Search -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Find Your <span class="highlight">Perfect Home</span> in Kenya</h1>
+                <p class="hero-subtitle">Trusted by thousands of Kenyans to buy, rent, or sell properties</p>
+                
+                <!-- Property Search Form -->
+                <div class="search-container">
+                    <div class="search-tabs">
+                        <button class="search-tab active" data-tab="buy">Buy</button>
+                        <button class="search-tab" data-tab="rent">Rent</button>
+                        <button class="search-tab" data-tab="commercial">Commercial</button>
+                    </div>
+                    
+                    <form class="search-form" id="propertySearch">
+                        <div class="search-row">
+                            <div class="search-group">
+                                <label for="location"><i class="fas fa-map-marker-alt"></i> Location</label>
+                                <select id="location" class="search-input">
+                                    <option value="">Anywhere in Kenya</option>
+                                    <option value="nairobi">Nairobi</option>
+                                    <option value="mombasa">Mombasa</option>
+                                    <option value="kilimani">Kilimani, Nairobi</option>
+                                    <option value="kileleshwa">Kileleshwa, Nairobi</option>
+                                    <option value="westlands">Westlands, Nairobi</option>
+                                    <option value="runda">Runda, Nairobi</option>
+                                    <option value="karen">Karen, Nairobi</option>
+                                    <option value="nyali">Nyali, Mombasa</option>
+                                </select>
+                            </div>
+                            
+                            <div class="search-group">
+                                <label for="property-type"><i class="fas fa-home"></i> Property Type</label>
+                                <select id="property-type" class="search-input">
+                                    <option value="">Any Type</option>
+                                    <option value="apartment">Apartment</option>
+                                    <option value="house">House</option>
+                                    <option value="townhouse">Townhouse</option>
+                                    <option value="commercial">Commercial</option>
+                                    <option value="land">Land</option>
+                                </select>
+                            </div>
+                            
+                            <div class="search-group">
+                                <label for="price-range"><i class="fas fa-tag"></i> Price Range (KSh)</label>
+                                <select id="price-range" class="search-input">
+                                    <option value="">Any Price</option>
+                                    <option value="0-5m">Up to 5M</option>
+                                    <option value="5m-10m">5M - 10M</option>
+                                    <option value="10m-20m">10M - 20M</option>
+                                    <option value="20m+">20M+</option>
+                                </select>
+                            </div>
+                            
+                            <div class="search-group">
+                                <label for="bedrooms"><i class="fas fa-bed"></i> Bedrooms</label>
+                                <select id="bedrooms" class="search-input">
+                                    <option value="">Any</option>
+                                    <option value="1">1+</option>
+                                    <option value="2">2+</option>
+                                    <option value="3">3+</option>
+                                    <option value="4">4+</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-search">
+                            <i class="fas fa-search"></i> Search Properties
+                        </button>
+                    </form>
+                    
+                    <p class="search-note"><i class="fas fa-shield-alt"></i> Verified listings only | <i class="fas fa-mobile-alt"></i> M-Pesa payments accepted</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="featured-properties">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Properties</h2>
+                <p class="section-subtitle">Handpicked homes in prime Kenyan locations</p>
+                <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="properties-grid">
+                <!-- Property Card 1 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Modern Apartment in Kilimani">
+                        <span class="property-badge for-sale">For Sale</span>
+                        <span class="property-price">KSh 18,500,000</span>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">Modern 3-Bedroom Apartment</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Kilimani, Nairobi</p>
+                        
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 3 Bed</span>
+                            <span><i class="fas fa-bath"></i> 2 Bath</span>
+                            <span><i class="fas fa-ruler-combined"></i> 1,200 sq.ft</span>
+                        </div>
+                        
+                        <p class="property-description">Spacious apartment with balcony, fitted kitchen, and secure parking. 24/7 security, gym, and pool access.</p>
+                        
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <div class="agent-avatar">MN</div>
+                                <div class="agent-details">
+                                    <p class="agent-name">Mohamed Nur</p>
+                                    <p class="agent-company">Verified Agent</p>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Card 2 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="House in Karen">
+                        <span class="property-badge for-rent">For Rent</span>
+                        <span class="property-price">KSh 250,000/mo</span>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">4-Bedroom Villa in Karen</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Karen, Nairobi</p>
+                        
+                        <div class="property-features">
+                            <span><i class="fas fa-bed"></i> 4 Bed</span>
+                            <span><i class="fas fa-bath"></i> 3 Bath</span>
+                            <span><i class="fas fa-ruler-combined"></i> 4,500 sq.ft</span>
+                        </div>
+                        
+                        <p class="property-description">Luxury villa with garden, staff quarters, and ample parking. Perfect for family living.</p>
+                        
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <div class="agent-avatar">AN</div>
+                                <div class="agent-details">
+                                    <p class="agent-name">Amina N.</p>
+                                    <p class="agent-company">Verified Agent</p>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Property Card 3 -->
+                <div class="property-card">
+                    <div class="property-image">
+                        <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Commercial Space Westlands">
+                        <span class="property-badge commercial">Commercial</span>
+                        <span class="property-price">KSh 65,000,000</span>
+                    </div>
+                    <div class="property-content">
+                        <h3 class="property-title">Office Space in Westlands</h3>
+                        <p class="property-location"><i class="fas fa-map-marker-alt"></i> Westlands, Nairobi</p>
+                        
+                        <div class="property-features">
+                            <span><i class="fas fa-building"></i> Office</span>
+                            <span><i class="fas fa-expand"></i> 3,000 sq.ft</span>
+                            <span><i class="fas fa-car"></i> 10 Parking</span>
+                        </div>
+                        
+                        <p class="property-description">Prime commercial space with reception area, meeting rooms, and fiber internet ready.</p>
+                        
+                        <div class="property-footer">
+                            <div class="agent-info">
+                                <div class="agent-avatar">KN</div>
+                                <div class="agent-details">
+                                    <p class="agent-name">Khalid N.</p>
+                                    <p class="agent-company">Verified Agent</p>
+                                </div>
+                            </div>
+                            <button class="btn btn-outline btn-sm">View Details</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neighborhood Guides Section -->
+    <section class="neighborhood-guides">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Explore Kenyan Neighborhoods</h2>
+                <p class="section-subtitle">Get to know the best areas to live in Kenya</p>
+            </div>
+            
+            <div class="neighborhoods-grid">
+                <div class="neighborhood-card">
+                    <div class="neighborhood-image" style="background-image: url('https://images.unsplash.com/photo-1559561738-23b0c2c5c7c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="neighborhood-overlay">
+                            <h3>Kilimani</h3>
+                            <p>Average Price: KSh 25M</p>
+                        </div>
+                    </div>
+                    <div class="neighborhood-content">
+                        <p>Trendy, central location with apartments, restaurants, and nightlife.</p>
+                        <a href="#" class="neighborhood-link">View 42 Properties <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="neighborhood-card">
+                    <div class="neighborhood-image" style="background-image: url('https://images.unsplash.com/photo-1570129477492-45c003edd2be?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="neighborhood-overlay">
+                            <h3>Karen</h3>
+                            <p>Average Price: KSh 45M</p>
+                        </div>
+                    </div>
+                    <div class="neighborhood-content">
+                        <p>Upscale suburb with large plots, international schools, and tranquil living.</p>
+                        <a href="#" class="neighborhood-link">View 28 Properties <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="neighborhood-card">
+                    <div class="neighborhood-image" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="neighborhood-overlay">
+                            <h3>Nyali, Mombasa</h3>
+                            <p>Average Price: KSh 35M</p>
+                        </div>
+                    </div>
+                    <div class="neighborhood-content">
+                        <p>Coastal living with beach access, resorts, and ocean-view properties.</p>
+                        <a href="#" class="neighborhood-link">View 35 Properties <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose NyumbaniHub?</h2>
+                <p class="section-subtitle">We're changing real estate in Kenya</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Verified Listings</h3>
+                    <p>Every property is physically verified by our team. No scams, no fake listings.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>Trusted Agents</h3>
+                    <p>All agents are vetted and rated by previous clients. Work with the best.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3>M-Pesa Integration</h3>
+                    <p>Secure payments via M-Pesa. Deposit, rent, or pay fees seamlessly.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-contract"></i>
+                    </div>
+                    <h3>Legal Support</h3>
+                    <p>Free legal consultation for all transactions over KSh 10M.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Mohamed Nur Section -->
+    <section class="about-founder">
+        <div class="container">
+            <div class="founder-content">
+                <div class="founder-image">
+                    <div class="image-placeholder">
+                        <span>Mohamed Nur</span>
+                        <p>Founder & CEO</p>
+                    </div>
+                </div>
+                <div class="founder-details">
+                    <h2>Meet Mohamed Nur</h2>
+                    <p class="founder-quote">"After 4 years in real estate, I saw that Kenyans needed a platform they could trust. NyumbaniHub was born to bring transparency and professionalism to our industry."</p>
+                    
+                    <div class="founder-stats">
+                        <div class="stat">
+                            <h3>4+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Properties Sold</p>
+                        </div>
+                        <div class="stat">
+                            <h3>98%</h3>
+                            <p>Client Satisfaction</p>
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary">Contact Mohamed</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">Nyumbani<span>Hub</span></div>
+                    <p class="footer-tagline">Karibu Nyumbani - Welcome Home</p>
+                    <p class="footer-address">
+                        <i class="fas fa-map-marker-alt"></i> Westlands Office Park, Nairobi<br>
+                        <i class="fas fa-phone"></i> +254 784011427<br>
+                        <i class="fas fa-envelope"></i> info@nyumbanihub.co.ke
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Buy Property</a></li>
+                        <li><a href="#">Rent Property</a></li>
+                        <li><a href="#">List Your Property</a></li>
+                        <li><a href="#">Neighborhood Guides</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">Anti-Fraud Policy</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                    
+                    <div class="newsletter">
+                        <p>Subscribe for new listings</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 NyumbaniHub. All rights reserved. | Founded by Mohamed Nur</p>
+                <p>Proudly Kenyan 🇰🇪</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
